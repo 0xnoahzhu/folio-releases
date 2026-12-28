@@ -14,12 +14,14 @@ chat box, does the bookkeeping.
   a git commit you can undo.
 - **Filio learns your habits** and asks only about what's new.
 - **Filio remembers** your accounts, people and preferences.
-- **Private by design.** Names and numbers are hidden before anything reaches a
-  model; your ledger stays in your folder.
+- **Private by design.** Names, addresses and account numbers are hidden
+  before text reaches a model; amounts and dates are not, because Filio needs
+  them. Your ledger stays in your folder.
 - **Any model:** Anthropic, OpenAI, Azure OpenAI or any OpenAI-compatible
   server, including one on your Mac.
 - **Also:** dashboards, accounts, saved queries, voice input, a PIN lock and
-  built-in [Fava](https://beancount.github.io/fava/).
+  [Fava](https://beancount.github.io/fava/) in its own window, as an optional
+  download.
 
 | Chat | Review |
 |---|---|
@@ -32,7 +34,7 @@ Screenshots use made-up data.
 ## Download
 
 [Folio for Mac](https://github.com/0xnoahzhu/folio-releases/releases/latest),
-Apple silicon, macOS 13 or later.
+Apple silicon, macOS 26 or later.
 
 [Move to another Mac](docs/move-to-another-mac.md) ·
 [Uninstall](docs/uninstall.md) · [License](docs/license.md)

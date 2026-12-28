@@ -18,16 +18,27 @@ licensed under the GNU GPL version 2. Folio follows it like this:
 - **The rest of Folio is a separate program.** The app you see (its window,
   Filio, privacy masking, sync) runs in its own process. It starts the engine,
   git and the other tools as separate programs and talks to them through
-  pipes, the way any app runs a command-line tool. It contains no GPL code, so
+  pipes, the way any app runs a command-line tool, or, for Fava, through a web
+  address that exists only on your Mac. It contains no GPL code, so
   the GPL does not extend to it.
-- **The bundled tools are included unchanged**, with their license texts.
+- **The tools are not in the app.** Folio downloads the ones you pick from
+  their publishers: Beancount and Fava from [PyPI](https://pypi.org/), Python
+  from [python-build-standalone](https://github.com/astral-sh/python-build-standalone/releases),
+  and Git from [dugite-native](https://github.com/desktop/dugite-native/releases),
+  the build GitHub Desktop uses. From Git it removes only parts it does not
+  use, such as the Keychain helper and Git LFS. git-crypt, which has no Mac
+  release of its own, comes from
+  [folio-tools](https://github.com/0xnoahzhu/folio-tools/releases), with its
+  source beside it.
 
-You can get the complete source code of every GPL program in any Folio release,
-including the engine, by opening an issue in the
-[folio-releases](https://github.com/0xnoahzhu/folio-releases/issues) repository. This offer is
-valid for at least three years after each release.
+You can get the complete source code of every GPL program that Folio
+distributes by opening an issue in the
+[folio-releases](https://github.com/0xnoahzhu/folio-releases/issues) repository:
+the engine and git-crypt for any release, and also Git, Beancount, beanquery,
+beanprice and the other GPL programs that were inside the app up to Folio
+1.2.10. This offer is valid for at least three years after each release.
 
-## Open-source software inside Folio
+## Open-source software Folio uses
 
 | Component | License | How Folio uses it | Source |
 |---|---|---|---|
@@ -39,9 +50,18 @@ valid for at least three years after each release.
 | [git-crypt](https://www.agwa.name/projects/git-crypt/) | GPL-3.0 or later | Separate program | [agwa.name](https://www.agwa.name/projects/git-crypt/downloads/) |
 | [Python](https://www.python.org/) | PSF-2.0 | Runs the engine | [python.org](https://www.python.org/downloads/source/) |
 | [OpenSSL](https://www.openssl.org/) | Apache-2.0 | Inside git-crypt | [GitHub](https://github.com/openssl/openssl/releases) |
-| [Electron](https://www.electronjs.org/) (with Chromium and Node.js), [React](https://react.dev/), i18next, Zustand, Zod | MIT (Chromium: BSD and others) | Part of the app | Their project pages |
+| [Sparkle](https://sparkle-project.org/) | MIT, with parts under BSD and similar licenses | Part of the app | [GitHub](https://github.com/sparkle-project/Sparkle) |
 | [Figtree](https://github.com/erikdkennedy/figtree) and [JetBrains Mono](https://github.com/JetBrains/JetBrainsMono) fonts | OFL-1.1 | Part of the app | Their project pages |
 
-Each release bundles the latest stable version of these tools. In the app,
-**Settings → About → Open source licenses** lists the exact versions, their
-full license texts and a link to the source code of each one.
+The license texts of what is part of the app are in
+`Folio.app/Contents/Resources`.
+
+Each release pins the latest stable version of these tools. In the app,
+**Settings → Tools** shows the version, license and source link of each
+download: Ledger engine (Python with Beancount, beanquery and beanprice), Git,
+git-crypt and Fava. The Ledger engine and Fava also bring the Python packages
+they need, most under MIT, BSD or Apache-2.0;
+[certifi](https://github.com/certifi/python-certifi) is MPL-2.0, and
+[beangulp](https://github.com/beancount/beangulp), which comes with Fava, is
+GPL-2.0. `tools.lock.json` in `Folio.app/Contents/Resources` lists every
+package with its version and license.
