@@ -12,6 +12,8 @@ chat box, does the bookkeeping.
   export, a PDF or a receipt photo.
 - **Checked before it's written.** Every change passes `bean-check` and becomes
   a git commit you can undo.
+- **A subscription calendar.** See what is charged on which day, what is still to
+  pay this month, and how long a prepaid balance lasts.
 - **Filio learns your habits** and asks only about what's new.
 - **Filio remembers** your accounts, people and preferences.
 - **Private by design.** Names, addresses and account numbers are hidden
