@@ -20,7 +20,8 @@ chat box, does the bookkeeping.
   before text reaches a model; amounts and dates are not, because Filio needs
   them. Your ledger stays in your folder.
 - **Any model:** Anthropic, OpenAI, Azure OpenAI or any OpenAI-compatible
-  server, including one on your Mac.
+  server, including one on your Mac. Or run Filio on agy, Google's Antigravity
+  CLI, with your own Google account and its quota.
 - **Also:** dashboards, accounts, saved queries, voice input, a PIN lock and
   [Fava](https://beancount.github.io/fava/) in its own window, as an optional
   download.
