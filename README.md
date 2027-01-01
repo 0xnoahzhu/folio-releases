@@ -21,7 +21,7 @@ chat box, does the bookkeeping.
   them. Your ledger stays in your folder.
 - **Any model:** Anthropic, OpenAI, Azure OpenAI or any OpenAI-compatible
   server, including one on your Mac. Or run Filio on agy, Google's Antigravity
-  CLI, with your own Google account and its quota.
+  CLI, or on Codex, OpenAI's CLI, with the account and quota you already have.
 - **Also:** dashboards, accounts, saved queries, voice input, a PIN lock and
   [Fava](https://beancount.github.io/fava/) in its own window, as an optional
   download.
